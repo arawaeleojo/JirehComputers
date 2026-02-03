@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Analytics Company</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- NAV -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/img/logo.png" alt="DataNova Logo">
+            </div>
+
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+
+                    <!-- Mobile only CTA -->
+                    <li class="mobile-cta">
+                        <a href="contact.html" class="nav-btn">Get Started</a>
+                    </li>
+                </ul>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+
+
+
+            <a href="contact.html" class="nav-btn">Get Started</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="courses-hero">
+        <div class="animated-grid"></div>
+    
+        <div class="container courses-hero-grid">
+    
+            <!-- Text -->
+            <div class="courses-hero-text" data-aos="fade-right">
+                <span class="eyebrow">Our Courses</span>
+                <h1>Build In-Demand Data & Technology Skills</h1>
+                <p>
+                    Explore practical, industry-focused training programmes designed
+                    to help professionals and organisations stay competitive in a
+                    data-driven world.
+                </p>
+    
+                <a href="#courseSearch" class="btn-primary">
+                    Browse Courses
+                </a>
+            </div>
+    
+            <!-- Course Categories -->
+            <div class="courses-hero-stats" data-aos="fade-left">
+    
+                <div class="course-stat">
+                    <h3>Excel</h3>
+                    <p>From fundamentals to advanced analytics</p>
+                </div>
+    
+                <div class="course-stat">
+                    <h3>Power BI</h3>
+                    <p>Data modelling, dashboards & visualisation</p>
+                </div>
+    
+                <div class="course-stat">
+                    <h3>SQL</h3>
+                    <p>Data warehousing & enterprise reporting</p>
+                </div>
+    
+                <div class="course-stat">
+                    <h3>Business Analytics</h3>
+                    <p>Decision-focused analysis & planning</p>
+                </div>
+    
+            </div>
+    
+        </div>
+    </section>
+
+
+    <section class="course-search">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="courseSearch" placeholder="Search courses (Excel, Power BI, SQL...)">
+                <button id="searchBtn" aria-label="Search">
+                    🔍
+                </button>
+            </div>
+            <p id="noResults" class="no-results">
+                No courses found. Try a different keyword.
+            </p>
+
+        </div>
+    </section>
+
+
+
+
+    <section class="courses-list">
+        <div class="container">
+            <div class="courses-grid">
+    
+                <!-- COURSE CARD -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80
+" alt="Microsoft Excel">
+                    <div class="course-content">
+                        <span class="course-price">₦50,000</span>
+                        <h4>Microsoft Excel (Basic & Intermediate)</h4>
+                        <p>
+                            Microsoft Excel is an indispensable tool used across
+                            modern business organisations for analysis and reporting…
+                        </p>
+    
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#excelBasicModal">
+                                Read more
+                            </a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Microsoft Excel (Basic & Intermediate)">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- Macro & VBA -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80
+" alt="Macro and VBA">
+                    <div class="course-content">
+                        <span class="course-price">₦100,000</span>
+                        <h4>Macro & VBA</h4>
+                        <p>
+                            Using VBA and macros gives you more power in Excel by automating tasks
+                            and accessing advanced functionality…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#macroVbaModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Macro & VBA">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Business Intelligence with Microsoft Excel -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80
+" alt="BI with Excel">
+                    <div class="course-content">
+                        <span class="course-price">₦150,000</span>
+                        <h4>Business Intelligence with Microsoft Excel</h4>
+                        <p>
+                            Learn how to build self-service Business Intelligence solutions using
+                            Microsoft Excel’s powerful toolsets…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#biExcelModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Business Intelligence with Microsoft Excel">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Excel Masterclass -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1531498860502-7c67cf02f657?auto=format&fit=crop&w=1200&q=80
+" alt="Excel Masterclass">
+                    <div class="course-content">
+                        <span class="course-price">₦100,000</span>
+                        <h4>Microsoft Excel Masterclass (Advanced)</h4>
+                        <p>
+                            Master advanced Excel techniques used for complex data analysis,
+                            reporting, and decision support…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#excelAdvancedModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Microsoft Excel Masterclass (Advanced)">
+                                Register
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- PowerPoint & Excel Fusion -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=1200&q=80
+
+" alt="Infographics">
+                    <div class="course-content">
+                        <span class="course-price">₦80,000</span>
+                        <h4>PowerPoint & Excel Fusion (Infographics)</h4>
+                        <p>
+                            Learn how to combine PowerPoint and Excel to create compelling
+                            infographics and visual presentations…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#pptExcelModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="PowerPoint & Excel Fusion (Infographics)">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Excel Dashboard Reporting -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=1200&q=80
+" alt="Dashboard Reporting">
+                    <div class="course-content">
+                        <span class="course-price">₦150,000</span>
+                        <h4>Microsoft Excel & Dashboard Reporting</h4>
+                        <p>
+                            Build interactive dashboards and performance reports using Microsoft
+                            Excel for data-driven decisions…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#excelDashboardModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Microsoft Excel & Dashboard Reporting">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Financial Modeling -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&w=1200&q=80
+" alt="Financial Modeling">
+                    <div class="course-content">
+                        <span class="course-price">₦120,000</span>
+                        <h4>Financial Modeling, Forecasting & Planning</h4>
+                        <p>
+                            Develop strong financial modelling skills used in corporate finance,
+                            valuation, and strategic planning…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#financialModelModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Financial Modeling, Forecasting & Planning">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Power BI -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1200&q=80
+" alt="Power BI">
+                    <div class="course-content">
+                        <span class="course-price">₦150,000</span>
+                        <h4>Data Analysis & Visualization with Microsoft Power BI</h4>
+                        <p>
+                            Learn how to visualize data and share insights across your organisation
+                            using Microsoft Power BI…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#powerBiModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Data Analysis & Visualization with Microsoft Power BI">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Power BI with R -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80
+" alt="Power BI with R">
+                    <div class="course-content">
+                        <span class="course-price">₦250,000</span>
+                        <h4>Power BI with R</h4>
+                        <p>
+                            Combine Power BI’s visualization capabilities with R’s statistical
+                            power for advanced analytics…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#powerBiRModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Power BI with R">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Power BI with Python -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80
+" alt="Power BI with Python">
+                    <div class="course-content">
+                        <span class="course-price">₦25,000</span>
+                        <h4>Power BI with Python</h4>
+                        <p>
+                            Learn how Python enhances data transformation, analysis, and
+                            visualization within Power BI…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#powerBiPythonModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Power BI with Python">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SharePoint -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80
+" alt="SharePoint">
+                    <div class="course-content">
+                        <span class="course-price">₦120,000</span>
+                        <h4>Microsoft SharePoint</h4>
+                        <p>
+                            Learn how to collaborate, manage documents, and streamline workflows
+                            using Microsoft SharePoint…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#sharepointModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Microsoft SharePoint">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SSIS -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=1200&q=80
+" alt="SSIS">
+                    <div class="course-content">
+                        <span class="course-price">₦150,000</span>
+                        <h4>Data Warehousing with Microsoft SQL (SSIS)</h4>
+                        <p>
+                            Learn how to build a data warehouse platform to support Business
+                            Intelligence solutions using SSIS…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#ssisModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Data Warehousing with Microsoft SQL (SSIS)">
+                                Register
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SSAS -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80
+" alt="SSAS">
+                    <div class="course-content">
+                        <span class="course-price">₦150,000</span>
+                        <h4>Data Modelling with Microsoft SQL (SSAS)</h4>
+                        <p>
+                            Learn how to design and implement multidimensional databases for
+                            Business Intelligence solutions…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#ssasModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Data modelling with Microsoft SQL (SSAS)">
+                                Register
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SSAS / SSRS -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80
+" alt="SSRS">
+                    <div class="course-content">
+                        <span class="course-price">₦250,000</span>
+                        <h4>Implementing Data Models & Reports (SSAS / SSRS)</h4>
+                        <p>
+                            Learn how to design and implement enterprise BI infrastructure for
+                            reporting and analytics…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#ssasSsrsModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Implementing Data Models & Reports (SSAS / SSRS)">
+                                Register
+                            </a>
+                    </div>
+                </div>
+                </div>
+
+                
+                <!-- SSRS / Power BI -->
+                <div class="course-card" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=80
+" alt="SSRS Power BI">
+                    <div class="course-content">
+                        <span class="course-price">₦150,000</span>
+                        <h4>Microsoft SQL Server Reporting Services (SSRS) / Power BI</h4>
+                        <p>
+                            Learn how to analyse data and create reports using SQL Server
+                            Reporting Services and Power BI…
+                        </p>
+                        <div class="course-actions">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#ssrsPowerBiModal">Read more</a>
+                            <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                                data-course="Microsoft SQL Server reporting Services (SSRS)">
+                                Register
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Repeat for other courses -->
+    
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- <div class="modal fade" id="excelBasicModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+    
+                <div class="modal-header">
+                    <h5 class="modal-title">Microsoft Excel (Basic & Intermediate)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+    
+                <div class="modal-body">
+                    <p>
+                        Microsoft Excel is an indispensable tool that has become an
+                        integral part of most business organisations across the globe.
+                        It is used for data analysis, reporting, modelling, and decision
+                        support across departments.
+                    </p>
+    
+                    <p>
+                        This course covers both basic and intermediate Excel concepts,
+                        helping participants build confidence in using formulas,
+                        functions, data analysis tools, and best practices.
+                    </p>
+                </div>
+    
+                <div class="modal-footer">
+                    <span class="fw-bold">Cost: ₦50,000</span>
+                    <a href="#" class="btn-primary">Register</a>
+                </div>
+    
+            </div>
+        </div>
+    </div> -->
+    <!-- Excel Basic & Intermediate -->
+    <div class="modal fade" id="excelBasicModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Microsoft Excel (Basic & Intermediate)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Microsoft Excel is an indispensable tool used across modern business
+                        organisations for data analysis, reporting, modelling, and decision-making.
+                    </p>
+                    <p>
+                        This course covers both basic and intermediate Excel concepts, helping
+                        participants gain confidence in formulas, functions, charts, data analysis
+                        tools, and best practices used in the workplace.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦50,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Microsoft Excel (Basic & Intermediate)">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Macro & VBA -->
+    <div class="modal fade" id="macroVbaModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Macro & VBA</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Using VBA and macros gives you more control and power in Excel by automating
+                        repetitive tasks and building custom solutions.
+                    </p>
+                    <p>
+                        Participants learn how to write VBA code, create macros, and improve efficiency
+                        while reducing errors in complex Excel workflows.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦100,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Macro & VBA">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- BI with Excel -->
+    <div class="modal fade" id="biExcelModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Business Intelligence with Microsoft Excel</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        This course focuses on building Self-Service Business Intelligence solutions
+                        using Microsoft Excel’s powerful BI features.
+                    </p>
+                    <p>
+                        Participants learn data modelling, analysis, and reporting techniques required
+                        to turn raw data into actionable insights.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦150,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Business Intelligence with Microsoft Excel">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Excel Advanced -->
+    <div class="modal fade" id="excelAdvancedModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Microsoft Excel Masterclass (Advanced)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        This masterclass is designed for professionals who want to deepen their Excel
+                        expertise and handle complex analytical tasks.
+                    </p>
+                    <p>
+                        Topics include advanced formulas, data models, automation concepts, and
+                        high-level reporting techniques.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦100,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Microsoft Excel Masterclass (Advanced)">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Infographics -->
+    <div class="modal fade" id="pptExcelModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">PowerPoint & Excel Fusion (Infographics)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Learn how to combine Excel data with PowerPoint design tools to create
+                        compelling infographics and business presentations.
+                    </p>
+                    <p>
+                        This course focuses on visual storytelling, layout techniques, and clarity
+                        in data communication.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦80,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="PowerPoint & Excel Fusion (Infographics)">
+                        Register
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Excel Dashboard -->
+    <div class="modal fade" id="excelDashboardModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Microsoft Excel & Dashboard Reporting</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        This course teaches participants how to build interactive dashboards and
+                        performance reports using Microsoft Excel.
+                    </p>
+                    <p>
+                        Ideal for analysts, managers, and professionals who rely on data-driven
+                        decision-making.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦150,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Microsoft Excel & Dashboard Reporting">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Financial Modelling -->
+    <div class="modal fade" id="financialModelModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Financial Modeling, Forecasting & Planning</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Financial modelling is a critical skill for professionals in corporate finance,
+                        investment, and strategic planning.
+                    </p>
+                    <p>
+                        This course covers forecasting techniques, scenario analysis, and model
+                        development for informed business decisions.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦120,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Financial Modeling, Forecasting & Planning">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Power BI -->
+    <div class="modal fade" id="powerBiModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Data Analysis & Visualization with Microsoft Power BI</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Microsoft Power BI is a business analytics solution that enables users
+                        to visualise data and share insights.
+                    </p>
+                    <p>
+                        Participants learn data modelling, DAX basics, dashboard design, and
+                        reporting best practices.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦150,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Data Analysis & Visualization with Microsoft Power BI">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Power BI with R -->
+    <div class="modal fade" id="powerBiRModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Power BI with R</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Power BI and R combine advanced statistical analysis with powerful
+                        data visualisation capabilities.
+                    </p>
+                    <p>
+                        This course teaches participants how to integrate R scripts into Power BI
+                        for advanced analytics.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦250,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Power BI with R">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Power BI with Python -->
+    <div class="modal fade" id="powerBiPythonModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Power BI with Python</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Python enhances Power BI by enabling advanced data transformation,
+                        analytics, and custom visuals.
+                    </p>
+                    <p>
+                        This course introduces Python integration within Power BI for analysts
+                        and data professionals.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦25,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Power BI with Python">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SharePoint -->
+    <div class="modal fade" id="sharepointModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Microsoft SharePoint</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        SharePoint is a collaboration platform that enables organisations to
+                        manage documents, workflows, and team collaboration.
+                    </p>
+                    <p>
+                        Participants learn how to configure and use SharePoint effectively
+                        in business environments.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦120,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Microsoft SharePoint">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SSIS -->
+    <div class="modal fade" id="ssisModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Data Warehousing with Microsoft SQL (SSIS)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Learn how to implement a data warehouse platform that supports
+                        Business Intelligence solutions.
+                    </p>
+                    <p>
+                        This course focuses on ETL processes using SQL Server Integration Services (SSIS).
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦150,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Data Warehousing with Microsoft SQL (SSIS)">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SSAS -->
+    <div class="modal fade" id="ssasModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Data Modelling with Microsoft SQL (SSAS)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        This course is aimed at BI developers and database professionals working
+                        with multidimensional data models.
+                    </p>
+                    <p>
+                        Participants learn to implement analytical solutions using SQL Server Analysis Services.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦150,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Data modelling with Microsoft SQL (SSAS)">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SSAS / SSRS -->
+    <div class="modal fade" id="ssasSsrsModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Implementing Data Models & Reports (SSAS / SSRS)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Learn how to design and implement enterprise BI infrastructure for
+                        data models and reports.
+                    </p>
+                    <p>
+                        Ideal for professionals building large-scale reporting and analytics solutions.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦250,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Implementing Data Models & Reports (SSAS / SSRS)">
+                        Register
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SSRS / Power BI -->
+    <div class="modal fade" id="ssrsPowerBiModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Microsoft SQL Server Reporting Services (SSRS) / Power BI</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        This course teaches participants how to analyse data and create reports
+                        using SQL Server Reporting Services and Power BI.
+                    </p>
+                    <p>
+                        Learn reporting concepts, dashboards, and best practices for enterprise reporting.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <strong>Cost: ₦150,000</strong>
+                    <a href="#" class="btn-primary small register-btn" data-bs-toggle="modal" data-bs-target="#courseRegisterModal"
+                        data-course="Microsoft SQL Server Reporting Services (SSRS) / Power BI">
+                        Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="courseRegisterModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+    
+                <div class="modal-header">
+                    <h5 class="modal-title">Course Registration</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+    
+                <div class="modal-body">
+    
+                    <form id="courseRegistrationForm">
+    
+                        <div class="row g-3">
+    
+                            <div class="col-md-6">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+    
+                            <div class="col-md-6">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+    
+                            <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+    
+                            <div class="col-md-6">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+    
+                            <div class="col-md-6">
+                                <label class="form-label">Organisation Name</label>
+                                <input type="text" class="form-control">
+                            </div>
+    
+                            <div class="col-md-6">
+                                <label class="form-label">Organisation Address</label>
+                                <input type="text" class="form-control">
+                            </div>
+    
+                            <div class="col-12">
+                                <label class="form-label">Course Title</label>
+                                <input type="text" id="courseTitleInput" class="form-control" readonly>
+                            </div>
+    
+                            <div class="col-md-4">
+                                <label class="form-label">No. of Delegates</label>
+                                <input type="number" class="form-control" min="1" value="1">
+                            </div>
+    
+                            <div class="col-md-4">
+                                <label class="form-label">Preferred Payment Option</label>
+                                <select class="form-select">
+                                    <option>Bank Deposit</option>
+                                    <option>Transfer</option>
+                                    <option>Online Payment</option>
+                                </select>
+                            </div>
+    
+                            <div class="col-md-4">
+                                <label class="form-label">Skill Level</label>
+                                <select class="form-select">
+                                    <option>None</option>
+                                    <option>Beginner</option>
+                                    <option>Intermediate</option>
+                                    <option>Advanced</option>
+                                </select>
+                            </div>
+    
+                            <div class="col-12">
+                                <label class="form-label">Expectations for this training</label>
+                                <textarea class="form-control" rows="3"></textarea>
+                            </div>
+    
+                            <div class="col-12">
+                                <label class="form-label">How did you hear about this program?</label>
+                                <input type="text" class="form-control">
+                            </div>
+    
+                        </div>
+    
+                        <div class="modal-footer mt-4">
+                            <button type="submit" class="btn-primary">
+                                Submit Registration
+                            </button>
+                        </div>
+    
+                    </form>
+    
+                </div>
+    
+            </div>
+        </div>
+    </div>
+
+
+    <section class="newsletter">
+        <div class="newsletter-grid"></div>
+
+        <div class="container newsletter-content" data-aos="fade-up">
+            <h2>Stay Ahead with Data & Tech Insights</h2>
+            <p>
+                Get updates on new courses, industry insights, and practical tips
+                delivered straight to your inbox.
+            </p>
+
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn-dark">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-grid" data-aos="fade-up" data-aos-delay="100">
+
+                <!-- Company Info -->
+                <div class="footer-col">
+                    <img src="assets/img/logo.png" alt="Jireh Computer Solutions Logo" class="footer-logo">
+
+                    <p>
+                        Jireh Computers is a private company limited by shares, registered and
+                        incorporated in Nigeria, providing reliable ICT solutions, training,
+                        and technology services to businesses and individuals.
+                    </p>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="footer-col">
+                    <h4>Useful Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Courses</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Contact -->
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong>Phone:</strong><br>
+                            +234 802 303 7488<br>
+                            +234 806 244 6972
+                        </li>
+                        <li>
+                            <strong>Address:</strong><br>
+                            21 Dipeolu Street, Ikeja,<br>
+                            By Allen Roundabout Bus Stop,<br>
+                            Obafemi Awolowo Road.
+                        </li>
+                    </ul>
+                </div>
+
+
+
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>
+                    © 2026 Jireh Computer Solution Ent. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 900,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 80
+        });
+    </script>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous">
+    </script>
+    <script>
+        const searchInput = document.getElementById('courseSearch');
+        const searchBtn = document.getElementById('searchBtn');
+        const courseCards = document.querySelectorAll('.course-card');
+        const noResults = document.getElementById('noResults');
+
+        function filterCourses() {
+            const query = searchInput.value.toLowerCase().trim();
+            let visibleCount = 0;
+
+            courseCards.forEach(card => {
+                const title = card.querySelector('h4').innerText.toLowerCase();
+                const description = card.querySelector('p').innerText.toLowerCase();
+
+                if (title.includes(query) || description.includes(query)) {
+                    card.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Show or hide "No results"
+            noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+
+        // Click search button
+        searchBtn.addEventListener('click', filterCourses);
+
+        // Typing / Enter key
+        searchInput.addEventListener('keyup', (e) => {
+            if (e.key === 'Enter') {
+                filterCourses();
+            }
+
+            // Reset when input is cleared
+            if (searchInput.value.trim() === '') {
+                courseCards.forEach(card => {
+                    card.style.display = 'block';
+                });
+                noResults.style.display = 'none';
+            }
+        });
+    </script>
+    <script>
+        const registerButtons = document.querySelectorAll('.register-btn');
+        const courseTitleInput = document.getElementById('courseTitleInput');
+
+        registerButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const courseTitle = button.getAttribute('data-course');
+                courseTitleInput.value = courseTitle;
+            });
+        });
+    </script>
+
+
+
+</body>
+
+</html>
